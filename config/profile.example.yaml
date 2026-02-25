@@ -1,0 +1,137 @@
+# ============================================================
+# Job Finder Bot - Your Profile
+# ============================================================
+# Fill this out with your info. The bot uses this to tailor
+# resumes and answer application questions on your behalf.
+# Copy this file to config/profile.yaml and customize it.
+# ============================================================
+
+personal:
+  first_name: "Jane"
+  last_name: "Doe"
+  email: "jane.doe@example.com"
+  phone: "+1-555-123-4567"
+  location: "San Francisco, CA"
+  linkedin_url: "https://linkedin.com/in/janedoe"
+  github_url: "https://github.com/janedoe"
+  website: "https://janedoe.dev"
+  summary: >
+    Software engineer with 4 years of experience building scalable
+    web applications. Passionate about clean architecture, developer
+    tools, and making technology more accessible.
+
+education:
+  - institution: "MIT"
+    degree: "Bachelor of Science"
+    field: "Computer Science"
+    graduation_year: 2021
+    gpa: "3.8"
+    highlights:
+      - "Dean's List all semesters"
+      - "Senior thesis on distributed systems"
+
+experience:
+  - company: "Tech Corp"
+    title: "Software Engineer"
+    start_date: "2021-06"
+    end_date: "Present"
+    location: "San Francisco, CA"
+    description: "Full-stack development on the core platform team."
+    highlights:
+      - "Led migration from monolith to microservices, reducing deploy times by 70%"
+      - "Built real-time notification system serving 2M+ users"
+      - "Mentored 3 junior engineers through onboarding"
+
+  - company: "Startup Inc"
+    title: "Software Engineering Intern"
+    start_date: "2020-06"
+    end_date: "2020-09"
+    location: "Remote"
+    description: "Backend development for an e-commerce platform."
+    highlights:
+      - "Implemented payment processing integration with Stripe"
+      - "Wrote automated test suite covering 85% of API endpoints"
+
+projects:
+  - name: "Open Source CLI Tool"
+    description: "A developer productivity tool for managing microservices locally"
+    technologies: ["Python", "Docker", "gRPC"]
+    url: "https://github.com/janedoe/cli-tool"
+
+  - name: "Real-time Chat App"
+    description: "End-to-end encrypted messaging app with WebSocket support"
+    technologies: ["TypeScript", "React", "Node.js", "PostgreSQL"]
+    url: "https://github.com/janedoe/chat-app"
+
+skills:
+  - "Python"
+  - "TypeScript"
+  - "JavaScript"
+  - "React"
+  - "Node.js"
+  - "PostgreSQL"
+  - "Docker"
+  - "AWS"
+  - "Git"
+  - "REST APIs"
+  - "GraphQL"
+  - "CI/CD"
+
+certifications:
+  - "AWS Solutions Architect Associate"
+
+languages:
+  - "English (native)"
+  - "Spanish (conversational)"
+
+# ============================================================
+# Job Search Preferences
+# ============================================================
+preferences:
+  titles:
+    - "Software Engineer"
+    - "Backend Engineer"
+    - "Full Stack Engineer"
+  locations:
+    - "San Francisco, CA"
+    - "New York, NY"
+    - "Remote"
+  remote: true
+  hybrid: true
+  onsite: false
+  min_salary: 120000
+  industries:
+    - "Technology"
+    - "Fintech"
+    - "Developer Tools"
+  keywords:
+    - "Python"
+    - "distributed systems"
+    - "microservices"
+  exclude_keywords:
+    - "security clearance required"
+    - "PHP"
+
+# ============================================================
+# Pre-filled answers to common application questions.
+# The bot will use these directly when it recognizes a matching
+# question, and use Claude to answer novel questions.
+# ============================================================
+custom_answers:
+  work_authorization: "Yes, I am authorized to work in the US."
+  sponsorship_needed: "No, I do not require sponsorship."
+  years_of_experience: "4"
+  willing_to_relocate: "Yes, for the right opportunity."
+  earliest_start_date: "2 weeks notice"
+
+# ============================================================
+# Extra context about you that helps Claude answer personal
+# questions more authentically (e.g., why you're looking,
+# your working style, what motivates you).
+# ============================================================
+personality_notes: >
+  I'm motivated by solving hard technical problems and working
+  with smart, collaborative teams. I prefer async-first remote
+  cultures. I care about code quality but I'm pragmatic—shipping
+  matters. Outside of work I enjoy hiking and contributing to
+  open source projects.
